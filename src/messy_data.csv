@@ -1,0 +1,11 @@
+ID,Name,Age,Department,Salary,Joining_Date
+1, Alice ,25.0,HR,50000.0,2020-01-10
+2,Bob,,IT,60000.0,not_a_date
+2,Charlie,35.0,Finance,,2019/05/20
+4,David,-5.0,Marketing,80000.0,2021-13-01
+5,,28.0,IT,62000.0,2022-03-15
+6,Eva,30.0,finance,-1000.0,2020-06-30
+7,Frank,999.0,HR ,75000.0,
+8,Grace,45.0,IT,,2018-07-25
+9,Heidi,,HR,70000.0,2019-11-11
+10,Ivan,38.0,New York,65000.0,2021-04-31
