@@ -55,3 +55,4 @@ class  DictionaryExample:
         dict2 = {"c":3,"d":4}
         merged_dict = {**dict1,**dict2}
         return merged_dict
+    
