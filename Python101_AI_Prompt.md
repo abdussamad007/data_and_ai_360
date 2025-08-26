@@ -2,6 +2,14 @@
 `
 * what are the top five things you should learn from Python?
 * different types of variables in Python?
-* 
+* Example of Numeric Types in python
+* Example of Sequence Data Types
+* Show String Example
+* Show list example
+* different operation on lists - show them in different methods 
+* Show tuple example
+* show range example
+* difference between tuple vs array vs list
+* tell me some scenarios to use Tuples with example
 
 `
