@@ -1,5 +1,6 @@
-## AI Prompts for to learn AI from scratch
+## AI Prompts for to learn Python from scratch
 `
+### 1 Variables, Data Types, and Operators
 * what are the top five things you should learn from Python?
 * different types of variables in Python?
 * Example of Numeric Types in python
@@ -11,5 +12,6 @@
 * show range example
 * difference between tuple vs array vs list
 * tell me some scenarios to use Tuples with example
+* different types of operators in Python and their common usage
 
 `

@@ -5,13 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d7e4e2e-5fbd-4066-916b-35a27169780a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/DataTypes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ListExamples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/SequenceDataTypes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/TupleExamples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/python101_interview_questions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/1.6RangeExample.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/1.7CommonOperatorsExample.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Python101_AI_Prompt.md" beforeDir="false" afterPath="$PROJECT_DIR$/Python101_AI_Prompt.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.2DataTypes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.4ListExamples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SequenceDataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.3SequenceDataTypes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/TupleExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.5TupleExamples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.1Variables.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +41,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.1.6RangeExample.executor": "Run",
+    "Python.1.7CommonOperatorsExample.executor": "Run",
     "Python.DataTypes.executor": "Run",
     "Python.Dictionary1.executor": "Run",
     "Python.ListExamples.executor": "Run",
@@ -50,6 +54,11 @@
     "git-widget-placeholder": "main"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
