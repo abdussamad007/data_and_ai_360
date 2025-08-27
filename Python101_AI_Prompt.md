@@ -13,5 +13,9 @@
 * difference between tuple vs array vs list
 * tell me some scenarios to use Tuples with example
 * different types of operators in Python and their common usage
+### 1. Special treatment with __Something__
+* What is __ in Python?
+* What is ___something__ mean
+* Give some example to use them.
 
 `

@@ -5,18 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d7e4e2e-5fbd-4066-916b-35a27169780a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/VariablesDataTypes.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.3SetExample.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.4Tuple.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.5Array.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/ListExamples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/Person.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/Prompts.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.1Variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.1Variables.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.2DataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.2DataTypes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.3SequenceDataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.3SequenceDataTypes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.4ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.4ListExamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.5TupleExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.5TupleExamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.6RangeExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.6RangeExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.7CommonOperatorsExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.7CommonOperatorsExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/utility/DictioNaryExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/2_DataStructures/DictionaryExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/utility/Dictionary1.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/2_DataStructures/Dictionary1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/utility/Utility.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python101_AI_Prompt.md" beforeDir="false" afterPath="$PROJECT_DIR$/Python101_AI_Prompt.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dictionary_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/2_DataStructures/Datastructure_AI_Prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/python101_interview_questions.md" beforeDir="false" afterPath="$PROJECT_DIR$/python101_interview_questions.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,10 +51,13 @@
     "Python.1.5TupleExamples.executor": "Run",
     "Python.1.6RangeExample.executor": "Run",
     "Python.1.7CommonOperatorsExample.executor": "Run",
+    "Python.1.8Dunder_SpecialTreatment.executor": "Run",
+    "Python.2.3SetExample.executor": "Run",
     "Python.DataTypes.executor": "Run",
     "Python.Dictionary1.executor": "Run",
     "Python.DictionaryExample.executor": "Run",
     "Python.ListExamples.executor": "Run",
+    "Python.Person.executor": "Run",
     "Python.SequenceDataTypes.executor": "Run",
     "Python.TupleExamples.executor": "Run",
     "Python.Variables.executor": "Run",
