@@ -1,6 +1,3 @@
-
-
-
 class  DictionaryExample:
     def __init__(self):
         self.person ={"name":"Bob", "city":"Pune","age":45}
@@ -55,4 +52,14 @@ class  DictionaryExample:
         dict2 = {"c":3,"d":4}
         merged_dict = {**dict1,**dict2}
         return merged_dict
-    
+
+dictionaryExample = DictionaryExample()
+print("Dictionary Created",dictionaryExample.create_dictionary())
+print("access_elements: ", dictionaryExample.access_elements())
+print("add_update_values: ",dictionaryExample.add_update_values)
+print("remove_items: ",dictionaryExample.remove_items())
+print("loop_dictionary: ",dictionaryExample.loop_dictionary())
+print("dict_methods: ",dictionaryExample.dict_methods())
+print("nested_dict: ",dictionaryExample.nested_dict())
+print("dict_comprehension: ",dictionaryExample.dict_comprehension())
+print("merge_dict: ",dictionaryExample.merge_dict())

@@ -17,12 +17,9 @@ class Variables:
             a="moding here inner variables"
         inner()
         print(a)
-    outer()
-
-
 
 var = Variables()
 var.this_local_var()
 print(var.name)
 print(var.this_is_global)
-var.outer()
+#var.outer()
