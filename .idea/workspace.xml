@@ -5,18 +5,50 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d7e4e2e-5fbd-4066-916b-35a27169780a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/VariablesDataTypes.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.3SetExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.4Tuple.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/2.5Array.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/2_DataStructures/ListExamples.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/Person.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/Prompts.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/6.ExceptionHandling/ExceptionHandling.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/1.DataCollection/DataCollection.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/10.PipelineCreationAutomation/PipelineCreationAutomation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/1.UnderstandDataDistribution/UnderstandDataDistribution.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/2.DetectOutliers/DetectOutliers.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/3.UnderstandRelationshipsBetweenVariables/UnderstandRelationshipsBetweenVariables.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/4.CategoricalFeatureAnalysis/CategoricalFeatureAnalysis.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/5.CorrelationMulticollinearity/CorrelationMulticollinearity.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/6.ClassImbalance/ClassImbalance.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/11.DataDiagnosis/7.DimensionalityReductionFprVisualization/DimensionalityReductionForVisualization.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/2.DataUnderstandingExploration/DataUnderstandingExploration.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/3.DataCleaning/DataCleaning.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/4.DataTransformation/DataTransformation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/5.EncodingCategoricalVariables/EncodingCategoricalVariables.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/6.FeatureEngineering/FeatureEngineering.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/7.Feature SelectionDimensionalityReduction/FeatureSelectionDimensionalityReduction.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/8.HandlingImbalancedData/HandlingImbalancedData.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/9.DataSplitting/DataSplitting.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/2.DataProcesingForML/DataProcesing_prompts_For_ML.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/3.DataComputation/1.BatchProcessing/BatchProcessing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/3.DataComputation/2.StreamProcessing/StreamProcessing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/3.DataComputation/3.DistributedComputing/3.DistributedComputing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/3.DataComputation/4.In-MemoryComputation/In-MemoryComputation.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python101_AI_Prompt.md" beforeDir="false" afterPath="$PROJECT_DIR$/Python101_AI_Prompt.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dictionary_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/2_DataStructures/Datastructure_AI_Prompts.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/python101_interview_questions.md" beforeDir="false" afterPath="$PROJECT_DIR$/python101_interview_questions.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.1Variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.1Variables.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.2DataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.2DataTypes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.3SequenceDataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.3SequenceDataTypes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.4ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.4ListExamples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.5TupleExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.5TupleExamples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.6RangeExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.6RangeExample.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.7CommonOperatorsExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.7CommonOperatorsExample.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1_VariablesDataTypesOperators/VariablesDataTypes_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/VariablesDataTypes_AI_Prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/2.1Dictionary1.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.1Dictionary1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/2.2DictionaryExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.2DictionaryExample.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/2.3SetExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.3SetExample.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/2.4Tuple.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.4Tuple.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/2.5Array.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.5Array.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/Datastructure_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/Datastructure_AI_Prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/2_DataStructures/ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/ListExamples.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/3.ControlFlow/control_flow_AI_prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/control_flow_AI_prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/4.FunctionsAndModules/function_and_modules_AI_prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/4.FunctionsAndModules/function_and_modules_AI_prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/OOAD_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/5.ObjectOrientedProgramming/OOAD_AI_Prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/5.ObjectOrientedProgramming/Person.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/5.ObjectOrientedProgramming/Person.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,11 +98,12 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/abdus/python101/src/2_DataStructures"
+    "last_opened_file_path": "/home/abdus/python101/src/Fundamentals"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/Fundamentals" />
       <recent name="$PROJECT_DIR$/src/2_DataStructures" />
       <recent name="$PROJECT_DIR$/src/1_VariablesDataTypesOperators" />
       <recent name="$PROJECT_DIR$" />
