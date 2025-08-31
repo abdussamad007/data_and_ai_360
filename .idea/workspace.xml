@@ -5,34 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d7e4e2e-5fbd-4066-916b-35a27169780a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/ControlBreakExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/ForLoopExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/IfElseExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/MatchCaseExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/WhileLoopExample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/DataArchitecture/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GCPProdDeployment/Production_Deployment_AI_Promt.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GCPProdDeployment/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GovernanceComplianceForAIModels/Governance_Compliance_AI_Prompts.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GovernanceComplianceForAIModels/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AI_deep_dive/semantic-search/semantic-search-ai-prrompts.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AI_deep_dive/vector-embedding/Vector-embedding-AI-PROMPTS.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/python101.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/python101.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.1Variables.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.1Variables.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.2DataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.2DataTypes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.3SequenceDataTypes.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.3SequenceDataTypes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.4ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.4ListExamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.5TupleExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.5TupleExamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.6RangeExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.6RangeExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.7CommonOperatorsExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.7CommonOperatorsExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/1.8Dunder_SpecialTreatment.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/1_VariablesDataTypesOperators/VariablesDataTypes_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/1.VariablesDataTypesOperators/VariablesDataTypes_AI_Prompts.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.1Dictionary1.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/2.1Dictionary1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.2DictionaryExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/2.2DictionaryExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.3SetExample.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/2.3SetExample.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.4Tuple.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/2.4Tuple.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/2.5Array.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/2.5Array.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/Datastructure_AI_Prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/Datastructure_AI_Prompts.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/2_DataStructures/ListExamples.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/2.DataStructures/ListExamples.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/control_flow_AI_prompts.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/3.ControlFlow/control_flow_AI_prompts.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/1.Fundamentals/6.ExceptionHandling/ExceptionHandling.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/1.Fundamentals/6.ExceptionHandling/ExceptionHandling.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +27,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "abdussamad007"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/abdussamad007/python101.git",
+    "accountId": "126220da-b572-40de-af54-b699f3134860"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -80,13 +70,15 @@
     "Python.helloworld.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/abdus/python101/src/Fundamentals"
+    "last_opened_file_path": "/home/abdus/data_and_ai_360/src/LLM_deep_drive/vector-embedding"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/LLM_deep_drive/vector-embedding" />
       <recent name="$PROJECT_DIR$/src/Fundamentals" />
       <recent name="$PROJECT_DIR$/src/2_DataStructures" />
       <recent name="$PROJECT_DIR$/src/1_VariablesDataTypesOperators" />
